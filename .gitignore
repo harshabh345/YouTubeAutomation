@@ -1,0 +1,10 @@
+client_secret.json
+token.json
+*.db
+__pycache__/
+logs/
+.venv/
+*.py[cod]
+metadata.csv
+videos/*
+!videos/.gitkeep

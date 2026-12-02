@@ -1,0 +1,19 @@
+{
+  "videos_folder": "videos",
+  "metadata_csv": "metadata.csv",
+  "database": "scheduler.db",
+  "oauth_client_file": "client_secret.json",
+  "token_file": "token.json",
+  "interval_hours": 4,
+  "first_publish_at": "2026-12-10T22:30:00+05:30",
+  "default_description": "Watch more Shorts on this channel! #Shorts",
+  "default_tags": [
+    "Shorts",
+    "YouTubeShorts"
+  ],
+  "category_id": "22",
+  "privacy_status": "private",
+  "timezone_note": "first_publish_at must include your local UTC offset, e.g. +05:30 for India.",
+  "upload_batch_limit": 99,
+  "schedule_from_database": true
+}
